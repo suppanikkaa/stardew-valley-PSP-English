@@ -4,6 +4,14 @@ English translation patch for the Russian-language Stardew Valley PSP homebrew p
 
 This repository contains the ready-to-install English `EBOOT.PBP`, the seven translated `.pak` files, documentation, and the original format tools used during the translation work.
 
+## Support
+
+If this patch helped you and you would like to buy me a coffee or support future language patches, you can do so here:
+
+**[Support suppanikkaa on SociaBuzz](https://sociabuzz.com/suppanikkaa/tribe)**
+
+Support is completely optional. The patch remains free to download and use.
+
 ## Source and credits
 
 - **PSP port source and porting credits:** [Stardew Valley PSP post by PortShelf on Telegram](https://t.me/PSPHB_Channel/764) ([PortShelf channel](https://t.me/PSPHB_Channel))
