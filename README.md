@@ -74,7 +74,7 @@ Run the original port once if you want to confirm that the unpatched installatio
 
 ### 2. Download the English patch
 
-Download this repository as a ZIP from GitHub using **Code > Download ZIP**, or clone the repository.
+Download `stardew-valley-psp-english-patch-v1.0.0.zip` from the [latest GitHub Release](https://github.com/suppanikkaa/stardew-valley-PSP-English/releases/latest).
 
 The patch contains:
 
@@ -94,8 +94,8 @@ stardew-valley/
 ### 3. Apply the patch
 
 1. Back up your existing `PSP/GAME/stardew-valley` folder.
-2. Copy the patch's `stardew-valley` folder into `PSP/GAME`.
-3. When asked, allow the copy to merge folders and overwrite existing files.
+2. Extract the patch ZIP into `PSP/GAME`.
+3. When asked, allow the extraction to merge folders and overwrite existing files.
 4. Confirm that `EBOOT.PBP` and the seven `.pak` files listed above were replaced.
 5. Do not rename anything.
 6. Keep the original `audio` folder and every other original `.pak` file that is not included in this patch.
