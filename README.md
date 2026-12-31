@@ -6,7 +6,7 @@ This repository contains the ready-to-install English `EBOOT.PBP`, the seven tra
 
 ## Source and credits
 
-- **PSP port source and porting credits:** [PortShelf, HomeBrew channel for PlayStation Portable](https://t.me/PSPHB_Channel)
+- **PSP port source and porting credits:** [Stardew Valley PSP post by PortShelf on Telegram](https://t.me/PSPHB_Channel/764) ([PortShelf channel](https://t.me/PSPHB_Channel))
 - **Original game:** Stardew Valley by ConcernedApe.
 - **English translation, format research, EBOOT text patch, and QWERTY keyboard fix:** this project.
 
@@ -46,16 +46,54 @@ The patch covers:
 
 ## Installation
 
-You need an existing installation of the Russian Stardew Valley PSP port.
+### 1. Download the original PSP port
+
+Download the original Russian Stardew Valley PSP port from the source post by PortShelf on Telegram:
+
+**[Stardew Valley PSP by PortShelf](https://t.me/PSPHB_Channel/764)**
+
+Extract the downloaded port so that its folder is placed at:
+
+```text
+PSP/GAME/stardew-valley/
+  EBOOT.PBP
+  data/
+    audio/
+    *.pak
+```
+
+Run the original port once if you want to confirm that the unpatched installation works before applying the English patch.
+
+### 2. Download the English patch
+
+Download this repository as a ZIP from GitHub using **Code > Download ZIP**, or clone the repository.
+
+The patch contains:
+
+```text
+stardew-valley/
+  EBOOT.PBP
+  data/
+    strings.pak
+    dialogue.pak
+    festivals.pak
+    events.pak
+    data.pak
+    title.pak
+    common.pak
+```
+
+### 3. Apply the patch
 
 1. Back up your existing `PSP/GAME/stardew-valley` folder.
-2. Download this repository as a ZIP, or clone it.
-3. Copy the included `stardew-valley` folder into `PSP/GAME`.
-4. Allow `EBOOT.PBP` and the seven `.pak` files in `data` to overwrite the existing files.
+2. Copy the patch's `stardew-valley` folder into `PSP/GAME`.
+3. When asked, allow the copy to merge folders and overwrite existing files.
+4. Confirm that `EBOOT.PBP` and the seven `.pak` files listed above were replaced.
 5. Do not rename anything.
-6. Fully close the game before testing. Do not test from a suspended session, because the port caches string tables in RAM.
+6. Keep the original `audio` folder and every other original `.pak` file that is not included in this patch.
+7. Fully close the game before testing. Do not test from a suspended session, because the port caches string tables in RAM.
 
-The final folder should contain the patched `EBOOT.PBP`, the seven translated `.pak` files listed above, and the remaining original files from your existing port installation.
+The final installation should contain the patched `EBOOT.PBP`, the seven translated `.pak` files, and the remaining original files from the PortShelf port.
 
 ## Keyboard
 
